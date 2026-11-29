@@ -85,6 +85,17 @@ Values: `NeoBrut.Palette.lime`, `NeoBrut.Space.md`, `NeoBrut.Typography.Size.tit
 2. `npm run build`
 3. Commit the JSON **and** the generated files.
 
+### App skins (Neo Brut)
+
+Data colours per app on top of Neo Brut; chrome, type, radii and shadows stay Neo Brut. Both modes defined.
+
+| App | Apply | File |
+|---|---|---|
+| Tonic (key, BPM, chords) | `<html class="skin-brutal" data-app="tonic">` | `skins/tonic.css`: slots, waveform, LED strip, chord timeline, recording |
+| Hz (tuner, notes in Hz, sound level) | `<html class="skin-brutal" data-app="hz">` | `skins/hz.css`: in tune / flat / sharp, meters, spectrum |
+
+Apps still written on the older `--color-*` tokens add `skins/neo-brut-bridge.css`, which maps them to `--nb-*` (dark and light).
+
 ## Other themes
 
 `themes/base.css`, `forms.css`, `projects.css`, `street.css` and the colour `skins/` are hand-written Tailwind themes for the apps; they predate the JSON pipeline.

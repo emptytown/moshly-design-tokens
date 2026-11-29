@@ -1,0 +1,46 @@
+/* ============================================================
+   MOSHLY NEO BRUT — Hz (tuner, notes in Hz, sound level)
+   Apply: <html class="skin-brutal" data-app="hz">   (+ theme-light for the light mode)
+   Load after dist/neo-brut.css (and skins/neo-brut-bridge.css if the app still uses --color-*).
+   Data colours only. A tuner is read at arm's length on stage: in tune / flat / sharp must differ in hue AND in shape
+   (the needle side), never by colour alone.
+   ============================================================ */
+
+.skin-brutal[data-app="hz"] {
+  /* Tuner */
+  --hz-in-tune: var(--nb-lime);        /* within the in-tune window (e.g. +-5 cents) */
+  --hz-flat: #6FB8FF;                  /* below the note */
+  --hz-sharp: #FF9F43;                 /* above the note */
+  --hz-needle: var(--nb-ink);
+  --hz-window: color-mix(in srgb, var(--nb-lime) 16%, transparent); /* the in-tune band behind the needle */
+  --hz-tick: var(--nb-line-strong);
+  --hz-tick-major: var(--nb-muted);
+  --hz-note: var(--nb-ink);            /* the big note name */
+  --hz-reading: var(--nb-muted);       /* "41.2 Hz  -3 cents" */
+  /* Sound level (SPL / LUFS meters): within, near and over the limit; the peak-hold mark; the reference line. */
+  --hz-meter-safe: var(--nb-lime);
+  --hz-meter-caution: #FFC24D;
+  --hz-meter-danger: var(--nb-red);
+  --hz-meter-track: var(--nb-paper-2);
+  --hz-peak-hold: var(--nb-ink);
+  --hz-reference: var(--nb-purple);
+  /* Spectrum / band bars and the note-history trace. */
+  --hz-band: #C575F8;
+  --hz-band-peak: #6FE3FF;
+  --hz-trace: var(--nb-ink);
+  --hz-grid: color-mix(in srgb, var(--nb-ink) 6%, transparent);
+}
+
+.skin-brutal.theme-light[data-app="hz"] {
+  --hz-in-tune: #3F7D00;
+  --hz-flat: #1D4ED8;
+  --hz-sharp: #C2410C;
+  --hz-window: color-mix(in srgb, #3F7D00 14%, transparent);
+  --hz-meter-safe: #3F7D00;
+  --hz-meter-caution: #A15C00;
+  --hz-meter-danger: var(--nb-red-ink);
+  --hz-meter-track: var(--nb-paper-2);
+  --hz-reference: var(--nb-purple-ink);
+  --hz-band: #5B3DF5;
+  --hz-band-peak: #0E7490;
+}
