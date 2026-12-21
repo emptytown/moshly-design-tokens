@@ -32,7 +32,7 @@ public struct NeoBrutMode: Equatable, Sendable {
     public let ink: NBColor
     /// Secondary text (6.9:1 on card).
     public let muted: NBColor
-    /// Hairline borders.
+    /// Borders (ink outline, as in day; only the colour changes).
     public let line: NBColor
     /// Outline buttons, dashed empty states.
     public let lineStrong: NBColor
@@ -44,14 +44,10 @@ public struct NeoBrutMode: Equatable, Sendable {
     /// Red used as text.
     public let redInk: NBColor
     public let shadowColor: NBColor
-    public let borderWidth: Double
-    public let radiusControl: Double
-    /// Cards / colour blocks.
-    public let radiusBlock: Double
     public let shadowSm: NBShadow
     public let shadowMd: NBShadow
     public let shadowLg: NBShadow
-    /// Hover lift only.
+    /// Hover lift = larger hard shadow.
     public let shadowElevate: NBShadow
 }
 
@@ -113,6 +109,11 @@ public enum NeoBrut {
     }
     public enum Radius {
         public static let pill: Double = 999
+        public static let control: Double = 6
+        public static let block: Double = 8
+    }
+    public enum Border {
+        public static let width: Double = 2.5
     }
 
     /// Dark mode (default): flat colour blocks, no offset shadows.
@@ -122,20 +123,17 @@ public enum NeoBrut {
         card: NBColor(hex: 0x232323, alpha: 1),
         ink: NBColor(hex: 0xFFFFFF, alpha: 1),
         muted: NBColor(hex: 0xA6A6A6, alpha: 1),
-        line: NBColor(hex: 0x2E2E2E, alpha: 1),
-        lineStrong: NBColor(hex: 0x3A3A3A, alpha: 1),
+        line: NBColor(hex: 0x000000, alpha: 1),
+        lineStrong: NBColor(hex: 0x000000, alpha: 1),
         grid: NBColor(hex: 0xFFFFFF, alpha: 0.031),
         focus: NBColor(hex: 0xD8FF54, alpha: 1),
         purpleInk: NBColor(hex: 0xC575F8, alpha: 1),
         redInk: NBColor(hex: 0xFF7A7A, alpha: 1),
-        shadowColor: NBColor(hex: 0x000000, alpha: 0),
-        borderWidth: 1.5,
-        radiusControl: 16,
-        radiusBlock: 28,
-        shadowSm: NBShadow(color: NBColor(hex: 0x000000, alpha: 0), x: 0, y: 0, blur: 0, spread: 0),
-        shadowMd: NBShadow(color: NBColor(hex: 0x000000, alpha: 0), x: 0, y: 0, blur: 0, spread: 0),
-        shadowLg: NBShadow(color: NBColor(hex: 0x000000, alpha: 0), x: 0, y: 0, blur: 0, spread: 0),
-        shadowElevate: NBShadow(color: NBColor(hex: 0x000000, alpha: 0.349), x: 0, y: 14, blur: 30, spread: 0)
+        shadowColor: NBColor(hex: 0x000000, alpha: 1),
+        shadowSm: NBShadow(color: NBColor(hex: 0x000000, alpha: 1), x: 2, y: 2, blur: 0, spread: 0),
+        shadowMd: NBShadow(color: NBColor(hex: 0x000000, alpha: 1), x: 4, y: 4, blur: 0, spread: 0),
+        shadowLg: NBShadow(color: NBColor(hex: 0x000000, alpha: 1), x: 6, y: 6, blur: 0, spread: 0),
+        shadowElevate: NBShadow(color: NBColor(hex: 0x000000, alpha: 1), x: 6, y: 6, blur: 0, spread: 0)
     )
 
     /// Light mode: cream paper, black ink borders, hard offset shadows.
@@ -152,9 +150,6 @@ public enum NeoBrut {
         purpleInk: NBColor(hex: 0x5B3DF5, alpha: 1),
         redInk: NBColor(hex: 0xD11A1A, alpha: 1),
         shadowColor: NBColor(hex: 0x111111, alpha: 1),
-        borderWidth: 2.5,
-        radiusControl: 6,
-        radiusBlock: 8,
         shadowSm: NBShadow(color: NBColor(hex: 0x111111, alpha: 1), x: 2, y: 2, blur: 0, spread: 0),
         shadowMd: NBShadow(color: NBColor(hex: 0x111111, alpha: 1), x: 4, y: 4, blur: 0, spread: 0),
         shadowLg: NBShadow(color: NBColor(hex: 0x111111, alpha: 1), x: 6, y: 6, blur: 0, spread: 0),

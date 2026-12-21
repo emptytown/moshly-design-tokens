@@ -3,33 +3,120 @@
   "nb": {
     "color": {
       "$type": "color",
-      "paper":       { "$value": "#F5F6FA", "$description": "Page background." },
-      "paper-2":     { "$value": "#ECEEF5", "$description": "Recessed areas." },
-      "card":        { "$value": "#FFFFFF", "$description": "Raised surfaces." },
-      "ink":         { "$value": "#0E0F14", "$description": "Text." },
-      "muted":       { "$value": "#4A4E66", "$description": "Secondary text." },
-      "line":        { "$value": "#DDE0EC", "$description": "Hairline borders." },
-      "line-strong": { "$value": "#C8CCE0" },
-      "grid":        { "$value": "#00000000", "$description": "No background grid in Legacy." },
-      "focus":       { "$value": "#5B4DFF" },
-      "purple-ink":  { "$value": "#A21CAF", "$description": "Magenta used as text (AA on white)." },
-      "red-ink":     { "$value": "#DC2626", "$description": "Red used as text (AA on white)." },
-      "shadow-color": { "$value": "#1B1E2E1F" }
-    },
-    "border": {
-      "width": { "$type": "dimension", "$value": { "value": 1, "unit": "px" } }
-    },
-    "radius": {
-      "$type": "dimension",
-      "control": { "$value": { "value": 12, "unit": "px" } },
-      "block":   { "$value": { "value": 20, "unit": "px" } }
+      "paper": {
+        "$value": "#F5F6FA",
+        "$description": "Page background."
+      },
+      "paper-2": {
+        "$value": "#ECEEF5",
+        "$description": "Recessed areas."
+      },
+      "card": {
+        "$value": "#FFFFFF",
+        "$description": "Raised surfaces."
+      },
+      "ink": {
+        "$value": "#0E0F14",
+        "$description": "Text."
+      },
+      "muted": {
+        "$value": "#4A4E66",
+        "$description": "Secondary text."
+      },
+      "line": {
+        "$value": "#DDE0EC",
+        "$description": "Hairline borders."
+      },
+      "line-strong": {
+        "$value": "#C8CCE0"
+      },
+      "grid": {
+        "$value": "#00000000",
+        "$description": "No background grid in Legacy."
+      },
+      "focus": {
+        "$value": "#5B4DFF"
+      },
+      "purple-ink": {
+        "$value": "#A21CAF",
+        "$description": "Magenta used as text (AA on white)."
+      },
+      "red-ink": {
+        "$value": "#DC2626",
+        "$description": "Red used as text (AA on white)."
+      },
+      "shadow-color": {
+        "$value": "#1B1E2E1F"
+      }
     },
     "shadow": {
       "$type": "shadow",
-      "sm":      { "$value": { "color": "#1B1E2E14", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 1, "unit": "px" }, "blur": { "value": 3, "unit": "px" }, "spread": { "value": 0, "unit": "px" } } },
-      "md":      { "$value": { "color": "{nb.color.shadow-color}", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 8, "unit": "px" }, "blur": { "value": 24, "unit": "px" }, "spread": { "value": 0, "unit": "px" } } },
-      "lg":      { "$value": { "color": "#1B1E2E29", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 16, "unit": "px" }, "blur": { "value": 40, "unit": "px" }, "spread": { "value": 0, "unit": "px" } } },
-      "elevate": { "$value": "{nb.shadow.lg}" }
+      "sm": {
+        "$value": {
+          "color": "{nb.color.shadow-color}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 3,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      },
+      "md": {
+        "$value": {
+          "color": "{nb.color.shadow-color}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 8,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 24,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      },
+      "lg": {
+        "$value": {
+          "color": "{nb.color.shadow-color}",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 16,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 40,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      },
+      "elevate": {
+        "$value": "{nb.shadow.lg}"
+      }
     }
   }
 }
