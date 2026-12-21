@@ -1,0 +1,124 @@
+{
+  "$description": "Neo Brut — dark mode (default). Flat, heavily rounded colour blocks on #181818; no offset shadows (they vanish on black).",
+  "nb": {
+    "color": {
+      "$type": "color",
+      "paper": {
+        "$value": "#181818",
+        "$description": "Page background."
+      },
+      "paper-2": {
+        "$value": "#111111",
+        "$description": "Sidebar / recessed areas."
+      },
+      "card": {
+        "$value": "#232323",
+        "$description": "Raised surfaces."
+      },
+      "ink": {
+        "$value": "#FFFFFF",
+        "$description": "Text."
+      },
+      "muted": {
+        "$value": "#A6A6A6",
+        "$description": "Secondary text (6.9:1 on card)."
+      },
+      "line": {
+        "$value": "#000000",
+        "$description": "Borders (ink outline, as in day; only the colour changes)."
+      },
+      "line-strong": {
+        "$value": "#000000",
+        "$description": "Outline buttons, dashed empty states."
+      },
+      "grid": {
+        "$value": "#FFFFFF08",
+        "$description": "Background grid lines."
+      },
+      "focus": {
+        "$value": "{nb.color.lime}"
+      },
+      "purple-ink": {
+        "$value": "{nb.color.purple}",
+        "$description": "Purple used as text."
+      },
+      "red-ink": {
+        "$value": "#FF7A7A",
+        "$description": "Red used as text."
+      },
+      "shadow-color": {
+        "$value": "#000000"
+      }
+    },
+    "shadow": {
+      "$type": "shadow",
+      "sm": {
+        "$value": {
+          "color": "{nb.color.shadow-color}",
+          "offsetX": {
+            "value": 2,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 2,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      },
+      "md": {
+        "$value": {
+          "color": "{nb.color.shadow-color}",
+          "offsetX": {
+            "value": 4,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 4,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      },
+      "lg": {
+        "$value": {
+          "color": "{nb.color.shadow-color}",
+          "offsetX": {
+            "value": 6,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 6,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 0,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        }
+      },
+      "elevate": {
+        "$value": "{nb.shadow.lg}",
+        "$description": "Hover lift = larger hard shadow."
+      }
+    }
+  }
+}

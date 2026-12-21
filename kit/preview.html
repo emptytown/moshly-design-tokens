@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Moshly kit — preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../dist/moshly.css" />
+  <link rel="stylesheet" href="moshly-kit.css" />
+  <style>
+    body { margin: 0; padding: 24px; background: #777; font-family: Inter, system-ui, sans-serif; display: flex; flex-wrap: wrap; gap: 24px; }
+    .phone { position: relative; width: 390px; height: 844px; overflow: hidden; border-radius: 28px; }
+    .phone .scroll { position: absolute; inset: 0; overflow: auto; padding: 24px 18px 110px; }
+    /* fixed → absolute inside the mock phone */
+    .phone .m-fab, .phone .m-tabbar { position: absolute; }
+    .phone .m-fab { bottom: 92px; }
+    .caption { position: absolute; top: 8px; right: 14px; font: 700 11px/1 Inter, sans-serif; opacity: .6; color: var(--nb-ink); }
+    .stack { display: grid; gap: 14px; margin-top: 22px; }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .name { font-family: var(--nb-font-family-display); font-weight: var(--nb-font-weight-display); font-size: 22px; letter-spacing: -0.02em; margin: 0; }
+    .muted { color: var(--nb-muted); font-size: 13px; margin: 4px 0 0; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  </style>
+</head>
+<body>
+  <template id="screen">
+    <div class="scroll">
+      <span class="caption"></span>
+      <h1 class="m-title">Office</h1>
+      <p class="m-subtitle">Stock, sales and cash for tonight's show</p>
+      <div class="stack">
+        <div class="m-seg"><button aria-pressed="true">Tally</button><button aria-pressed="false">Register</button></div>
+        <input class="m-input" placeholder="Search products…" />
+        <div class="stats">
+          <div class="m-card m-stat"><span>Sold</span><span>48</span></div>
+          <div class="m-card m-stat"><span>Cash</span><span>€960</span></div>
+          <div class="m-card m-stat"><span>Left</span><span>112</span></div>
+        </div>
+        <div class="m-strip">Tonight · 21 December 2026, Lisbon</div>
+        <div class="m-card">
+          <div class="row"><p class="name">Tour tee</p><span class="m-badge m-badge--ink">On sale</span></div>
+          <p class="muted">Black · S M L XL · €25</p>
+          <div class="row" style="margin-top:12px"><span class="m-badge m-badge--ok">32 left</span><button class="m-btn m-btn--primary">Sell</button></div>
+        </div>
+        <div class="m-card">
+          <div class="row"><p class="name">Hoodie</p><span class="m-badge m-badge--warn">Low stock</span></div>
+          <p class="muted">Purple · M L · €45</p>
+          <div class="row" style="margin-top:12px"><span class="m-badge m-badge--danger">2 left</span><button class="m-btn">Edit</button></div>
+        </div>
+        <span class="m-label">Session</span>
+      </div>
+    </div>
+    <button class="m-fab" aria-label="Add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+    <nav class="m-tabbar">
+      <a class="m-tab" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg>Office</a>
+      <a class="m-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Tally</a>
+      <a class="m-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18M18 17V9M13 17V5M8 17v-3"/></svg>Stats</a>
+      <a class="m-tab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</a>
+    </nav>
+  </template>
+  <script>
+    const combos = [
+      ['skin-brutal theme-light', 'Neo Brut · Day'],
+      ['skin-brutal', 'Neo Brut · Night'],
+      ['skin-legacy theme-light', 'Legacy · Day'],
+      ['skin-legacy', 'Legacy · Night'],
+    ];
+    const tpl = document.getElementById('screen');
+    for (const [cls, name] of combos) {
+      const phone = document.createElement('div');
+      phone.className = 'phone m-paper ' + cls;
+      phone.append(tpl.content.cloneNode(true));
+      phone.querySelector('.caption').textContent = name;
+      document.body.append(phone);
+    }
+  </script>
+</body>
+</html>
