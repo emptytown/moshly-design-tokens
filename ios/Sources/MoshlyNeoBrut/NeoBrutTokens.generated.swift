@@ -32,7 +32,7 @@ public struct NeoBrutMode: Equatable, Sendable {
     public let ink: NBColor
     /// Secondary text (6.9:1 on card).
     public let muted: NBColor
-    /// Borders: light outline so it reads on the dark paper (day uses ink).
+    /// Borders: mid grey so it reads on the dark paper without glare (day uses ink).
     public let line: NBColor
     /// Outline buttons, dashed empty states.
     public let lineStrong: NBColor
@@ -123,17 +123,17 @@ public enum NeoBrut {
         card: NBColor(hex: 0x232323, alpha: 1),
         ink: NBColor(hex: 0xFFFFFF, alpha: 1),
         muted: NBColor(hex: 0xA6A6A6, alpha: 1),
-        line: NBColor(hex: 0xEDEDED, alpha: 1),
-        lineStrong: NBColor(hex: 0xEDEDED, alpha: 1),
+        line: NBColor(hex: 0x5A5A5A, alpha: 1),
+        lineStrong: NBColor(hex: 0x5A5A5A, alpha: 1),
         grid: NBColor(hex: 0xFFFFFF, alpha: 0.031),
         focus: NBColor(hex: 0xD8FF54, alpha: 1),
         purpleInk: NBColor(hex: 0xC575F8, alpha: 1),
         redInk: NBColor(hex: 0xFF7A7A, alpha: 1),
-        shadowColor: NBColor(hex: 0xEDEDED, alpha: 1),
-        shadowSm: NBShadow(color: NBColor(hex: 0xEDEDED, alpha: 1), x: 2, y: 2, blur: 0, spread: 0),
-        shadowMd: NBShadow(color: NBColor(hex: 0xEDEDED, alpha: 1), x: 4, y: 4, blur: 0, spread: 0),
-        shadowLg: NBShadow(color: NBColor(hex: 0xEDEDED, alpha: 1), x: 6, y: 6, blur: 0, spread: 0),
-        shadowElevate: NBShadow(color: NBColor(hex: 0xEDEDED, alpha: 1), x: 6, y: 6, blur: 0, spread: 0)
+        shadowColor: NBColor(hex: 0x000000, alpha: 1),
+        shadowSm: NBShadow(color: NBColor(hex: 0x000000, alpha: 1), x: 2, y: 2, blur: 0, spread: 0),
+        shadowMd: NBShadow(color: NBColor(hex: 0x000000, alpha: 1), x: 4, y: 4, blur: 0, spread: 0),
+        shadowLg: NBShadow(color: NBColor(hex: 0x000000, alpha: 1), x: 6, y: 6, blur: 0, spread: 0),
+        shadowElevate: NBShadow(color: NBColor(hex: 0x000000, alpha: 1), x: 6, y: 6, blur: 0, spread: 0)
     )
 
     /// Light mode: cream paper, black ink borders, hard offset shadows.
