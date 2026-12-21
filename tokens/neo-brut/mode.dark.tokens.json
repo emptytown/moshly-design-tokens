@@ -24,11 +24,11 @@
         "$description": "Secondary text (6.9:1 on card)."
       },
       "line": {
-        "$value": "#000000",
-        "$description": "Borders (ink outline, as in day; only the colour changes)."
+        "$value": "#EDEDED",
+        "$description": "Borders: light outline so it reads on the dark paper (day uses ink)."
       },
       "line-strong": {
-        "$value": "#000000",
+        "$value": "#EDEDED",
         "$description": "Outline buttons, dashed empty states."
       },
       "grid": {
@@ -47,7 +47,7 @@
         "$description": "Red used as text."
       },
       "shadow-color": {
-        "$value": "#000000"
+        "$value": "#EDEDED"
       }
     },
     "shadow": {
