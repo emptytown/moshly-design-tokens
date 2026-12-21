@@ -129,8 +129,8 @@ const modeKeys = neo.modeKeys; // source order
 
 // Each skin answers to the hub's classes and to the attributes the apps set on <html>.
 const SELECTORS = {
-  neo: { dark: '.skin-brutal,\n[data-skin="neo"]', light: '.skin-brutal.theme-light,\n[data-skin="neo"][data-mode="light"]' },
-  legacy: { dark: '.skin-legacy,\n[data-skin="legacy"]', light: '.skin-legacy.theme-light,\n[data-skin="legacy"][data-mode="light"]' },
+  neo: { dark: '.skin-brutal,\nhtml[data-skin="neo"]', light: '.skin-brutal.theme-light,\nhtml[data-skin="neo"][data-mode="light"]' },
+  legacy: { dark: '.skin-legacy,\nhtml[data-skin="legacy"]', light: '.skin-legacy.theme-light,\nhtml[data-skin="legacy"][data-mode="light"]' },
 };
 const skinCss = (skin, sel) => `${sel.dark} {
   color-scheme: dark;

@@ -11,7 +11,7 @@
    ============================================================ */
 
 .skin-legacy,
-[data-skin="legacy"] {
+html[data-skin="legacy"] {
   color-scheme: dark;
   /* ── Shared ── */
   --nb-lime: #6B5CFF; /* Primary actions and 'you are here' (Legacy: electric violet; the token keeps its Neo Brut name). */
@@ -65,7 +65,7 @@
 }
 
 .skin-legacy.theme-light,
-[data-skin="legacy"][data-mode="light"] {
+html[data-skin="legacy"][data-mode="light"] {
   color-scheme: light;
   --nb-paper: #F5F6FA; /* Page background. */
   --nb-paper-2: #ECEEF5; /* Recessed areas. */
