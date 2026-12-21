@@ -4,13 +4,39 @@ One source of truth for the Moshly look, on every platform.
 
 ```
 tokens/neo-brut/*.tokens.json   ← edit here (W3C Design Tokens format)
+tokens/legacy/*.tokens.json     ← Legacy Purple: same names, its own values
         │  npm run build
-        ├─► dist/neo-brut.css                               web: CSS custom properties
+        ├─► dist/moshly.css (both skins), dist/neo-brut.css, dist/legacy.css   web: CSS custom properties
         ├─► themes/neo-brut.css (imports the above)         web apps: Tailwind CSS v4 theme
         └─► ios/Sources/MoshlyNeoBrut/*.swift               iOS: Swift package (SwiftUI)
 ```
 
 Generated files are committed, so consumers never need to build. CI (`npm run check`) fails if they are out of date.
+
+## Two skins, one set of names
+
+The Moshly look comes in two skins, each dark and light: **Neo Brut** and **Legacy Purple**. Both define the same `--nb-*` variables (the prefix is historical), so a component written once follows either skin. The **Shell** (moshly.io, Browshly) owns the choice: apps never pick a skin themselves inside it; `MoshlyShell.applyStyle()` (emptytown/moshly-modules) applies what the Shell sends.
+
+| Skin | Dark | Light |
+|---|---|---|
+| Neo Brut | `class="skin-brutal"` / `data-skin="neo"` | add `theme-light` / `data-mode="light"` |
+| Legacy Purple | `class="skin-legacy"` / `data-skin="legacy"` | add `theme-light` / `data-mode="light"` |
+
+In Legacy, `--nb-lime` is the violet primary and `--nb-purple` the magenta identity colour: the names mean the role, not the hue.
+
+### Kit (`kit/moshly-kit.css`)
+
+The shared pieces, plain CSS on the tokens (preview: `kit/preview.html`): `.m-paper` (grid paper), `.m-statusbar` (blurred band under the iPhone status bar), `.m-title` (page title on a tag), `.m-label`, `.m-card`, `.m-strip` (date strip), `.m-badge` (`--ink --primary --ok --warn --danger --soft`), `.m-btn` (`--primary --danger --ghost`), `.m-seg` (segmented switch, `aria-pressed`), `.m-input`, `.m-stat`, `.m-fab` (round button, bottom right, where the Radial Dial sits), `.m-tabbar` + `.m-tab` (`aria-current="page"`).
+
+React apps on shadcn/ui also load `themes/moshly-app.css`, which points `--primary`, `--card`, `--border` … at the tokens.
+
+```css
+@import "@moshly/apps-tokens/moshly";
+@import "@moshly/apps-tokens/kit";
+@import "@moshly/apps-tokens/themes/moshly-app";
+```
+
+Apps without a package manager vendor the three files (copy, do not edit the copy).
 
 ## Neo Brut
 

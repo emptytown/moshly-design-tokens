@@ -16,7 +16,12 @@
     "./tokens/colors": "./tokens/colors.css",
     "./neo-brut": "./dist/neo-brut.css",
     "./themes/neo-brut": "./themes/neo-brut.css",
-    "./tokens/neo-brut/*": "./tokens/neo-brut/*"
+    "./tokens/neo-brut/*": "./tokens/neo-brut/*",
+    "./moshly": "./dist/moshly.css",
+    "./legacy": "./dist/legacy.css",
+    "./kit": "./kit/moshly-kit.css",
+    "./themes/moshly-app": "./themes/moshly-app.css",
+    "./tokens/legacy/*": "./tokens/legacy/*"
   },
   "keywords": [
     "design-tokens",
@@ -25,6 +30,7 @@
     "design-system",
     "apps",
     "themes",
+    "kit",
     "skins",
     "neo-brut",
     "dtcg",
@@ -47,6 +53,7 @@
   "files": [
     "dist",
     "themes",
+    "kit",
     "skins",
     "tokens",
     "build"

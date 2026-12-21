@@ -1,0 +1,35 @@
+{
+  "$description": "Legacy Purple — dark mode (default). The original electric-glass look: deep navy, violet accent, soft shadows, generous radius.",
+  "nb": {
+    "color": {
+      "$type": "color",
+      "paper":       { "$value": "#0E0F14", "$description": "Page background." },
+      "paper-2":     { "$value": "#141624", "$description": "Sidebar / recessed areas." },
+      "card":        { "$value": "#1B1E2E", "$description": "Raised surfaces." },
+      "ink":         { "$value": "#E6E7EB", "$description": "Text." },
+      "muted":       { "$value": "#A4A7B5", "$description": "Secondary text." },
+      "line":        { "$value": "#24273A", "$description": "Hairline borders." },
+      "line-strong": { "$value": "#2D3048", "$description": "Outline buttons, dashed empty states." },
+      "grid":        { "$value": "#FFFFFF00", "$description": "No background grid in Legacy." },
+      "focus":       { "$value": "#7C6DFF" },
+      "purple-ink":  { "$value": "#E879F9", "$description": "Magenta used as text." },
+      "red-ink":     { "$value": "#F87171", "$description": "Red used as text." },
+      "shadow-color": { "$value": "#00000066" }
+    },
+    "border": {
+      "width": { "$type": "dimension", "$value": { "value": 1, "unit": "px" } }
+    },
+    "radius": {
+      "$type": "dimension",
+      "control": { "$value": { "value": 12, "unit": "px" } },
+      "block":   { "$value": { "value": 20, "unit": "px" }, "$description": "Cards." }
+    },
+    "shadow": {
+      "$type": "shadow",
+      "sm":      { "$value": { "color": "#00000059", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 1, "unit": "px" }, "blur": { "value": 3, "unit": "px" }, "spread": { "value": 0, "unit": "px" } } },
+      "md":      { "$value": { "color": "{nb.color.shadow-color}", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 8, "unit": "px" }, "blur": { "value": 24, "unit": "px" }, "spread": { "value": 0, "unit": "px" } } },
+      "lg":      { "$value": { "color": "#00000080", "offsetX": { "value": 0, "unit": "px" }, "offsetY": { "value": 16, "unit": "px" }, "blur": { "value": 40, "unit": "px" }, "spread": { "value": 0, "unit": "px" } } },
+      "elevate": { "$value": "{nb.shadow.lg}", "$description": "Hover lift." }
+    }
+  }
+}

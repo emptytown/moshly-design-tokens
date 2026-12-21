@@ -1,0 +1,29 @@
+{
+  "$description": "Moshly Legacy Purple — values that differ from Neo Brut's core (tokens/neo-brut/core.tokens.json); everything else is inherited. Same token names, so every component written for the Moshly tokens follows both skins. Edit here, then run `npm run build`.",
+  "nb": {
+    "color": {
+      "$type": "color",
+      "lime":       { "$value": "#6B5CFF", "$description": "Primary actions and 'you are here' (Legacy: electric violet; the token keeps its Neo Brut name)." },
+      "lime-hover": { "$value": "#7C6DFF" },
+      "purple":     { "$value": "#C026D3", "$description": "Identity: plan, avatar, user name, end markers (Legacy: magenta)." },
+      "red":        { "$value": "#EF4444", "$description": "Destructive fill, always with `on` text." },
+      "on":         { "$value": "#FFFFFF", "$description": "Text and icons on primary, purple and red fills." }
+    },
+    "font": {
+      "family": {
+        "$type": "fontFamily",
+        "base":    { "$value": ["Inter", "SF Pro Text", "system-ui", "sans-serif"] },
+        "display": { "$value": ["Inter", "SF Pro Display", "system-ui", "sans-serif"] },
+        "script":  { "$value": ["Inter", "system-ui", "sans-serif"], "$description": "Legacy has no script face: the accent word is set in Inter." }
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "display": { "$value": 800 }
+      },
+      "tracking": {
+        "$type": "number",
+        "display": { "$value": -0.03, "$description": "em" }
+      }
+    }
+  }
+}
